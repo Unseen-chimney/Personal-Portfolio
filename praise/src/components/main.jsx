@@ -1,9 +1,9 @@
-import Nav from "./components/nav"
+import Nav from "./nav"
 
 const main = () => {
   return (
-   <div className="bg-indigo-600">
-        <Nav/>
+   <div className='bg-indigo-600'>
+      <Nav/>
    </div>
   )
 }

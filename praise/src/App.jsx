@@ -1,4 +1,4 @@
-import Main from "./components/nav"
+import Main from "./components/main"
 
 function App() {
 
