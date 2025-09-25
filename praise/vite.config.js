@@ -6,5 +6,18 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [
     react(),
-    tailwindcss()],
+    tailwindcss({
+      theme: {
+        screens: {
+          extend: {
+            ssm: '375px',
+            sm: '640px',
+            md: '768px',
+            lg: '1024px',
+          },
+        },
+      },
+    }
+    ),
+  ],
 })
