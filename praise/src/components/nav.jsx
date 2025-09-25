@@ -49,7 +49,7 @@ function closeMenu() {
             </ul>
           </div>
           ):(
-              <div></div>
+              <div> </div>
           )}
           
         </div>
