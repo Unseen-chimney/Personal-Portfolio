@@ -63,7 +63,7 @@ export const Projects = () => {
                             <div className='md:flex'>
                                 <div className='p-8'>
                                     <div className='uppercase tracking-wide text-sm to-indigo-500 font-semibold'>
-                                        Poker Game
+                                        Poker Game 
                                     </div>
 
                                     <a href="#">Poker Game</a>
