@@ -3,72 +3,72 @@ import FlutterImg from '../assets/flutter.png'
 import ReactImg from '../assets/react.png'
 import JavaImg from '../assets/Java.png'
 
-function Services () {
+function Services() {
   return (
-    <div className='bg-indigo-800 m-20 p-10 rounded-xl'>
+    <div className="bg-indigo-800 m-20 p-10 rounded-2xl shadow-xl">
 
-      <h1 className='text-3xl text-center text-white mt-10'>Services</h1>
+      <h1 className="text-4xl text-center text-white font-bold mt-5">Services</h1>
+      <p className="text-center text-indigo-200 mt-2 max-w-2xl mx-auto">
+        I provide modern, scalable, and high-quality solutions across mobile, web, and backend development.
+      </p>
 
-      <div className='flex sm:flex-col lg:flex-row justify-center gap-6'>
-        <div className="relative rounded-xl overflow-auto p-8 hover:animate-pulse ">
-          <div className="overflow-hidden relative max-w-md mx-auto bg-white shadow-lg 
-        ring-1 ring-black/5 rounded-xl flex items-center gap-6 dark:bg-slate-800 dark:highlight-white/5">
-            <img src={DartImg} className='absolute w-19 h-19 rounded-full shadow-lg' />
-            <div className='min-w-0 py-5 pl-28 pr-5'>
-              <div className='text-slate-900 font-medium text-sm sm:text-base truncate dark:text-slate-200'>
-                Dart for Mobile Frontend Development
-              </div>
-              <div className='text-slate-500 font-medium text-sm sm:text-base leading-tight truncate dark:text-slate-400'>
-                Mobile Development
-              </div>
-            </div>
+      <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+
+        {/* Dart */}
+        <div className="p-6 bg-white rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300">
+          <div className="flex items-center gap-4 mb-4">
+            <img src={DartImg} alt="Dart" className="w-14 h-14 rounded-full shadow-md" />
+            <h2 className="text-xl font-semibold text-indigo-800">Dart</h2>
           </div>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            I use <b>Dart</b> for mobile frontend development, ensuring 
+            high-performance apps with clean architecture. Dart’s flexibility 
+            makes it a solid foundation for modern cross-platform solutions.
+          </p>
         </div>
-        <div className="relative rounded-xl overflow-auto p-8 hover:animate-pulse ">
-          <div className="overflow-hidden relative max-w-md mx-auto bg-white shadow-lg 
-        ring-1 ring-black/5 rounded-xl flex items-center gap-6 dark:bg-slate-800 dark:highlight-white/5">
-            <img src={FlutterImg} className='absolute w-19 h-19 rounded-full shadow-lg' />
-            <div className='min-w-0 py-5 pl-28 pr-5'>
-              <div className='text-slate-900 font-medium text-sm sm:text-base truncate dark:text-slate-200'>
-                Flutter Framework
-              </div>
-              <div className='text-slate-500 font-medium text-sm sm:text-base leading-tight truncate dark:text-slate-400'>
-                Mobile Development
-              </div>
-            </div>
+
+        {/* Flutter */}
+        <div className="p-6 bg-white rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300">
+          <div className="flex items-center gap-4 mb-4">
+            <img src={FlutterImg} alt="Flutter" className="w-14 h-14 rounded-full shadow-md" />
+            <h2 className="text-xl font-semibold text-indigo-800">Flutter</h2>
           </div>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            With <b>Flutter</b>, I build stunning, cross-platform applications 
+            for iOS and Android. I focus on beautiful UI, smooth animations, 
+            and native-level performance.
+          </p>
         </div>
-        <div className="relative rounded-xl overflow-auto p-8 hover:animate-pulse ">
-          <div className="overflow-hidden relative max-w-md mx-auto bg-white shadow-lg 
-        ring-1 ring-black/5 rounded-xl flex items-center gap-6 dark:bg-slate-800 dark:highlight-white/5">
-            <img src={ReactImg} className='absolute w-19 h-19 rounded-full shadow-lg' />
-            <div className='min-w-0 py-5 pl-28 pr-5'>
-              <div className='text-slate-900 font-medium text-sm sm:text-base truncate dark:text-slate-200'>
-                React for responsive websites
-              </div>
-              <div className='text-slate-500 font-medium text-sm sm:text-base leading-tight truncate dark:text-slate-400'>
-                Web Development
-              </div>
-            </div>
+
+        {/* React */}
+        <div className="p-6 bg-white rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300">
+          <div className="flex items-center gap-4 mb-4">
+            <img src={ReactImg} alt="React" className="w-14 h-14 rounded-full shadow-md" />
+            <h2 className="text-xl font-semibold text-indigo-800">React</h2>
           </div>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            Using <b>React</b>, I craft responsive, interactive websites 
+            that adapt to all screen sizes. Combined with <b>Tailwind CSS</b>, 
+            I deliver sleek, modern UIs with excellent user experiences.
+          </p>
         </div>
-        <div className="relative rounded-xl overflow-auto p-8 hover:animate-pulse ">
-          <div className="overflow-hidden relative max-w-md mx-auto bg-white shadow-lg 
-        ring-1 ring-black/5 rounded-xl flex items-center gap-6 dark:bg-slate-800 dark:highlight-white/5">
-            <img src={JavaImg} className='absolute w-19 h-19 rounded-full shadow-lg' />
-            <div className='min-w-0 py-5 pl-28 pr-5'>
-              <div className='text-slate-900 font-medium text-sm sm:text-base truncate dark:text-slate-200'>
-                Java for backend development
-              </div>
-              <div className='text-slate-500 font-medium text-sm sm:text-base leading-tight truncate dark:text-slate-400'>
-                BackEnd Development
-              </div>
-            </div>
+
+        {/* Java */}
+        <div className="p-6 bg-white rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300">
+          <div className="flex items-center gap-4 mb-4">
+            <img src={JavaImg} alt="Java" className="w-14 h-14 rounded-full shadow-md" />
+            <h2 className="text-xl font-semibold text-indigo-800">Java</h2>
           </div>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            Our backend services use <b>Java</b> with frameworks like Spring Boot 
+            to build scalable APIs and enterprise-grade applications. 
+            I ensure security, reliability, and performance in every system.
+          </p>
         </div>
+
       </div>
     </div>
   )
 }
 
-export default Services;
+export default Services

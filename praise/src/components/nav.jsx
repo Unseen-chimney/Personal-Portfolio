@@ -20,7 +20,7 @@ function closeMenu() {
 
   return (
     <>
-        <div className="flex items-center justify-between p-10 lg:flex-row ">
+        <div className="flex items-center justify-between bg-indigo-600 p-10 lg:flex-row ">
             <div>
               <a href="#" className=" text-white font-mono text-3xl tracking-wider flex items-center"><CgNametag/>Praise Ayoola</a>
             </div>
@@ -43,7 +43,7 @@ function closeMenu() {
 
         <div>
           {toggle ? (
-            <div className="flex justify-between ml-10">
+            <div className="flex justify-between ml-10 bg-indigo-600">
             <ul>
               <li> <Link to="/" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Home</Link> </li>
               <li> <Link to="/about" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">About Me</Link></li>

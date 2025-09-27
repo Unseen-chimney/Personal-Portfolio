@@ -10,8 +10,9 @@ import Footer from "./components/footer"
 
 const Main = () => {
   return (
-    <div className="bg-indigo-600 min-h-screen">
+    <div className="flex flex-col min-h-screen">
       <Nav />
+      <div className="flex-grow bg-indigo-600">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -20,6 +21,7 @@ const Main = () => {
         <Route path="/contact" element={<Contact/>} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      </div>
       <div>
         <Footer/>
     </div>
