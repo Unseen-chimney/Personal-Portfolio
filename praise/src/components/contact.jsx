@@ -34,7 +34,7 @@ function Contact() {
           <h2 className="text-3xl font-bold mb-4">Contact Information</h2>
           <p className="text-indigo-200 mb-6">
             Feel free to reach out with any questions or project inquiries.
-            We’d love to collaborate with you!
+            I’d love to collaborate with you!
           </p>
           <ul className="space-y-3 text-indigo-100">
             <li>

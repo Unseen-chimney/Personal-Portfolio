@@ -91,7 +91,7 @@ function Projects() {
                                         Event Room Layout Planner
                                     </div>
 
-                                    <a href="#">Interior Design Website</a>
+                                    <a href="#">JavaScript</a>
                                     <p className='mt-2 text-slate-500'>
                                         I developed an interactive Event Room Layout Planner using JavaScript, 
                                         allowing users to select, drag, and drop tables to design a customized seating arrangement.
