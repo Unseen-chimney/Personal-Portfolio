@@ -3,7 +3,7 @@ import RealEstateImg from '../assets/realestate.jpg'
 import DrawPoker from '../assets/drawpoker.jpg'
 import Oak from '../assets/oak.jpg'
 
-export const Projects = () => {
+function Projects () {
     return (
         <>
             <div className='bg-indigo-800 m-20 max-w-full'>
@@ -110,4 +110,6 @@ export const Projects = () => {
         </>
     )
 }
+
+export default Projects;
 

@@ -3,7 +3,9 @@ import { AiOutlineClose } from "react-icons/ai";
 import { HiMenuAlt1 } from "react-icons/hi";
 import { useState } from "react";
 
-const nav = () => {
+import { Link } from 'react-router-dom';
+
+function Nav  ()  {
 
 
 const [toggle, setToggle] = useState(false);
@@ -24,10 +26,11 @@ function closeMenu() {
             </div>
             <div className="space-x-4">
               <div className="hidden lg:flex space-x-2">
-              <a href="#" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">About Me</a>
-              <a href="#" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Projects</a>
-              <a href="#" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Services</a>
-              <a href="#" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Contact Me</a>
+              <Link to="/" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Home</Link>
+              <Link to="/about" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">About Me</Link>
+              <Link to="/projects" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Projects</Link>
+              <Link to="/services" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Services</Link>
+              <Link to="/contact" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Contact</Link>
               </div>
               <div className="ssm:block lg:hidden">
                 {toggle ? (
@@ -42,10 +45,11 @@ function closeMenu() {
           {toggle ? (
             <div className="flex justify-between ml-10">
             <ul>
-              <li className="text-white text-xl mb-2 cursor-pointer">About Me</li>
-              <li className="text-white text-xl mb-2 cursor-pointer">Projects</li>
-              <li className="text-white text-xl mb-2 cursor-pointer">Services</li>
-              <li className="text-white text-xl mb-2 cursor-pointer">Contact Me</li>
+              <li> <Link to="/" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Home</Link> </li>
+              <li> <Link to="/about" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">About Me</Link></li>
+              <li> <Link to="/projects" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Projects</Link></li>
+              <li> <Link to="/services" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Services</Link></li>
+              <li> <Link to="/contact" className=" text-white hover:bg-indigo-800 rounded-full px-5 py-2 text-xl">Contact</Link></li>
             </ul>
           </div>
           ):(
@@ -57,4 +61,4 @@ function closeMenu() {
   )
 }
 
-export default nav;
+export default Nav;
