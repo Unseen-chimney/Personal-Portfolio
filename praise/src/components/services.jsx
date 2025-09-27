@@ -1,7 +1,7 @@
 import DartImg from '../assets/dart.png'
 import FlutterImg from '../assets/flutter.png'
 import ReactImg from '../assets/react.png'
-import JavaImg from '../assets/Java.png'
+import JavaImg from '../assets/java.png'
 
 function Services() {
   return (
