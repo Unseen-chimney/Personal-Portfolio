@@ -7,7 +7,7 @@ import Services from "./components/services";
 import NotFound from "./components/NotFound";
 import Nav from "./components/nav"
 import Footer from "./components/footer"
-import Signin from "./components/auth/signin";
+import Signin from "./components/auth/Signin";
 import Signup from "./components/auth/Signup";
 
 // Project CRUD Components
