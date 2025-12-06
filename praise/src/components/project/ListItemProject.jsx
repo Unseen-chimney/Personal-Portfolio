@@ -1,22 +1,22 @@
+import { memo, useCallback } from "react";
 import { remove } from "../../datasource/api-project";
 import { Link } from "react-router-dom";
 
-const ListItemProject = ({ project, onRemoved }) => {
+const ListItemProject = memo(({ project, onRemoved }) => {
 
-    const handleRemove = (id) => {
+    const handleRemove = useCallback(async (id) => {
         if (window.confirm('Are you sure you want to delete this project?')) {
-            remove(id)
-                .then(data => {
-                    if (data && data.success) {
-                        if (typeof onRemoved === 'function') onRemoved(id);
-                    }
-                })
-                .catch(err => {
-                    alert(err.message);
-                    console.log(err);
-                });
+            try {
+                const data = await remove(id);
+                if (data && data.success) {
+                    if (typeof onRemoved === 'function') onRemoved(id);
+                }
+            } catch (err) {
+                alert(err.message);
+                console.error('Error removing project:', err);
+            }
         }
-    };
+    }, [onRemoved]);
 
     return (
         <tr className="hover:bg-gray-50">
@@ -43,6 +43,8 @@ const ListItemProject = ({ project, onRemoved }) => {
             </td>
         </tr>
     );
-}
+});
+
+ListItemProject.displayName = 'ListItemProject';
 
 export default ListItemProject;

@@ -1,33 +1,38 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useCallback, memo } from 'react';
 import { list } from '../../datasource/api-project';
 import ListItemProject from './ListItemProject';
 import { Link } from 'react-router-dom';
 
 const ListProject = () => {
     const [projectList, setProjectList] = useState([]);
-    let [isLoading, setIsLoading] = useState(true);
+    const [isLoading, setIsLoading] = useState(true);
+    const [error, setError] = useState(null);
 
-    const loadProjects = () => {
-        list().then((data) => {
+    const loadProjects = useCallback(async () => {
+        try {
+            setIsLoading(true);
+            setError(null);
+            const data = await list();
             if (data) {
                 setProjectList(data || []);
-                setIsLoading(false);
             }
-        }).catch(err => {
-            alert(err.message);
-            console.log(err);
-        });
-    }
+        } catch (err) {
+            setError(err.message);
+            console.error('Error loading projects:', err);
+        } finally {
+            setIsLoading(false);
+        }
+    }, []);
 
     // When the component loads.
     useEffect(() => {
         loadProjects();
-    }, []);
+    }, [loadProjects]);
 
     // When a item is removed.
-    const handleRemove = () => {
+    const handleRemove = useCallback(() => {
         loadProjects();
-    }
+    }, [loadProjects]);
 
     return (
         <div className="min-h-screen bg-gradient-to-br from-indigo-50 to-indigo-100 py-12 px-4">
@@ -42,9 +47,20 @@ const ListProject = () => {
                     </Link>
                 </div>
 
-                {isLoading && <div className="text-center text-2xl text-gray-600">Loading...</div>}
+                {isLoading && (
+                    <div className="text-center text-2xl text-gray-600">
+                        <div className="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-indigo-600"></div>
+                        <p className="mt-4">Loading projects...</p>
+                    </div>
+                )}
 
-                {!isLoading && (
+                {error && (
+                    <div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+                        Error: {error}
+                    </div>
+                )}
+
+                {!isLoading && !error && (
                     <div className="bg-white rounded-lg shadow-xl overflow-hidden">
                         <div className="overflow-x-auto">
                             <table className="w-full">
