@@ -1,27 +1,27 @@
 # Personal Portfolio
 
-My portfolio site, built with React and Tailwind CSS, with an admin area for managing projects, services and contacts through a JWT secured API.
+A dark, responsive single page portfolio built with React and Tailwind CSS that presents my experience, featured projects and skills.
 
 **Live site:** https://personal-portfolio-rn82.onrender.com
-**Backend repo:** https://github.com/Unseen-chimney/Portfolio-Backend
+**Related API repo:** https://github.com/Unseen-chimney/Portfolio-Backend
 
 ## Features
-- Public pages: Home, About (with a downloadable resume PDF), Projects, Services and Contact, plus a 404 page.
-- Sign up and sign in against the backend. The JWT and username are kept in `sessionStorage`, and the navbar switches between Sign In and Sign Out.
-- Create, list, edit and delete screens for projects, services and contacts (`/projects/list`, `/services/list`, `/contacts/list`), with write requests sent with the user's token.
-- A `ListProject` view optimized with `useCallback` and `memo`.
+- One page with Hero, About, Experience, Featured projects, Skills and Contact sections, plus a downloadable resume PDF.
+- All wording lives in `praise/src/data/content.js`, so the components only handle layout.
+- Project cards with webp screenshots (`praise/public/projects/`), one line descriptions, tech tags, and GitHub and demo links.
+- Accessible: a skip link, visible keyboard focus, alt text on every image, labelled icon links, and animations turned off for users who prefer reduced motion.
+- Fast: self hosted fonts, lazy loaded images, and no backend calls.
 
 ## Tech stack
-React 19, Vite 7, React Router 7, Tailwind CSS 4, react-icons, jwt-decode. Hosted on Render.
+React 19, Vite 7, Tailwind CSS 4, react-icons, Fontsource (Inter, JetBrains Mono). Hosted on Render.
 
 ## Setup
 ```bash
 cd praise
 npm install
-echo "VITE_APP_APIURL=http://localhost:3000" > .env   # URL of the backend API
-npm run dev                                           # http://localhost:5173
+npm run dev        # http://localhost:5173
 ```
-`npm run build` creates a production build. A recorded Cypress flow lives in `praise/cypress/tests/ui/`. Cypress isn't a project dependency yet, so run it with `npx cypress open`.
+For a production build, run `npm run build`, then `npm run preview` to serve it at http://localhost:4173.
 
 ## What I built
-Everything in this repo, built solo: page design and layout, routing, the auth helper, the CRUD screens and API client modules (`src/datasource`), and the Render deployment. The API is my [Portfolio-Backend](https://github.com/Unseen-chimney/Portfolio-Backend) repo.
+Everything in this repo, built solo: the design, the section components, the content and the Render deployment. My separate Express and MongoDB REST API, with JWT authentication and admin roles, lives in the [Portfolio-Backend](https://github.com/Unseen-chimney/Portfolio-Backend) repo.
