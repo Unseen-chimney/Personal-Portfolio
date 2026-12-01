@@ -124,14 +124,12 @@ export const projects = [
     description:
       "This responsive React and Tailwind CSS site, plus a separate Express and MongoDB REST API with JWT authentication, owner based authorization, and admin roles.",
     tags: ["React", "Vite", "Tailwind CSS", "Express", "MongoDB", "JWT", "Render"],
-    placeholder: {
-      label: "Code style illustration of four Portfolio Backend API endpoints.",
-      lines: [
-        { method: "GET", path: "/api/projects", note: "public" },
-        { method: "POST", path: "/api/auth/signin", note: "returns JWT" },
-        { method: "PUT", path: "/api/projects/:id", note: "owner only" },
-        { method: "PUT", path: "/api/users/setadmin/:userID", note: "admin only" },
-      ],
+    image: {
+      src: "/projects/portfolio.webp",
+      width: 1440,
+      height: 900,
+      fit: "cover",
+      alt: "Portfolio home screen with a dark theme, the name Praise Ayoola, a headline about seeking a summer 2027 work term, and View projects, Download resume and GitHub buttons.",
     },
     links: [
       { label: "GitHub", href: "https://github.com/Unseen-chimney/Personal-Portfolio" },
